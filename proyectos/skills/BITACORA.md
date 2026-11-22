@@ -22,6 +22,8 @@ Copia en Google Drive: Proyectos IA / skills / Bitácora — skills (https://doc
 
 ## Entradas
 
+- 2026-11-22 18:37 — Claude (claude-opus-5-5) — HECHO — Revisión semanal: sin actividad nueva (0 commits y 0 skills de Nick cambiadas desde el 2026-11-15; chats no visibles desde la tarea). Sincronización: nada que subir; sigue reinstalar router-ing y osciloscopio-ds215h sin subir (espera la propuesta del 2026-11-15). Skills_Fisica: sin acceso. selector-ia vence revisión el 2026-11-23.
+
 ### 2026-11-15 18:40 — Claude (claude-opus-5-5) — PROPUESTA
 **Qué:** (monitor) 3 propuestas, detalle en proyectos/skills/monitor/2026-11-15.md: (1) agregar osciloscopio-ds215h a Skills_Fisica en registry/REPOS.yml (la bitácora del 2026-11-09 dice que ya está allá); (2) pasar a parametros-impresion las lecciones del morcelador: override de z-hop del filamento, CFS vacío, PETG HF ≠ Elegoo, reinicio de los slicers; (3) diseno-cad-fusion: exigir STL con encabezado de 80 bytes que abra en Bambu.
 **Fuentes:** bitácora morcelador-contenido 2026-11-11 14:02 y 2026-11-12 13:28; bitácora skills 2026-11-09 11:19; sincronizar.py 2026-11-15.
