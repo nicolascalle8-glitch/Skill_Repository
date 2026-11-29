@@ -22,6 +22,8 @@ Copia en Google Drive: Proyectos IA / skills / Bitácora — skills (https://doc
 
 ## Entradas
 
+- 2026-11-29 18:38 — Claude (claude-opus-5-5) — HECHO — Revisión semanal: sin actividad nueva (0 commits y 0 skills de Nick cambiadas desde el 2026-11-22; chats no visibles desde la tarea). Sincronización: nada que subir; sigue reinstalar router-ing y osciloscopio-ds215h sin subir (espera la propuesta del 2026-11-15). Skills_Fisica: sin acceso. selector-ia tiene la revisión vencida desde el 2026-11-23.
+
 - 2026-11-22 18:37 — Claude (claude-opus-5-5) — HECHO — Revisión semanal: sin actividad nueva (0 commits y 0 skills de Nick cambiadas desde el 2026-11-15; chats no visibles desde la tarea). Sincronización: nada que subir; sigue reinstalar router-ing y osciloscopio-ds215h sin subir (espera la propuesta del 2026-11-15). Skills_Fisica: sin acceso. selector-ia vence revisión el 2026-11-23.
 
 ### 2026-11-15 18:40 — Claude (claude-opus-5-5) — PROPUESTA
